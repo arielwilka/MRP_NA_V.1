@@ -1,0 +1,92 @@
+[2026-02-03 17:11:08,093] INFO Watching for file changes with StatReloader
+[2026-02-03 17:17:56,002] INFO "OPTIONS /api/core/auth/login/ HTTP/1.1" 200 0
+[2026-02-03 17:21:18,312] INFO C:\Users\stuff\Documents\MRP_NA_V.1\Backend\config\settings.py changed, reloading.
+[2026-02-03 17:21:19,366] INFO Watching for file changes with StatReloader
+[2026-02-03 17:22:00,948] INFO C:\Users\stuff\Documents\MRP_NA_V.1\Backend\config\settings.py changed, reloading.
+[2026-02-03 17:22:01,993] INFO Watching for file changes with StatReloader
+[2026-02-03 17:22:29,029] INFO "OPTIONS /api/core/auth/login/ HTTP/1.1" 200 0
+[2026-02-03 17:22:30,302] INFO {"timestamp": "2026-02-03 17:22:30", "request_id": "8ea3e5db-e1b1-4423-ae9b-27a0c1eeaf9d", "user": "Anonymous", "ip": "127.0.0.1", "method": "POST", "path": "/api/core/auth/login/", "status": 200, "duration_ms": 1263.03, "payload": {}}
+[2026-02-03 17:22:30,303] INFO "POST /api/core/auth/login/ HTTP/1.1" 200 628
+[2026-02-03 17:30:02,720] INFO {"timestamp": "2026-02-03 17:30:02", "request_id": "5f44ecbd-3db7-4622-b37d-3a6a4bdb3dc6", "user": "Anonymous", "ip": "127.0.0.1", "method": "POST", "path": "/api/core/auth/login/", "status": 200, "duration_ms": 1020.14, "payload": {}}
+[2026-02-03 17:30:02,721] INFO "POST /api/core/auth/login/ HTTP/1.1" 200 628
+[2026-02-03 21:14:22,693] INFO Watching for file changes with StatReloader
+[2026-02-03 21:14:48,752] INFO Watching for file changes with StatReloader
+[2026-02-03 21:16:11,961] INFO Watching for file changes with StatReloader
+[2026-02-03 21:18:18,404] INFO "OPTIONS /api/core/auth/login/ HTTP/1.1" 200 0
+[2026-02-03 21:18:18,726] INFO {"timestamp": "2026-02-03 21:18:18", "request_id": "00ddb037-f00a-4d3f-87b6-c01334cb9be0", "user": "Anonymous", "ip": "127.0.0.1", "method": "POST", "path": "/api/core/auth/login/", "status": 200, "duration_ms": 315.46, "payload": {}}
+[2026-02-03 21:18:18,727] INFO "POST /api/core/auth/login/ HTTP/1.1" 200 628
+[2026-02-03 21:19:29,095] WARNING {"timestamp": "2026-02-03 21:19:29", "request_id": "3fcfe9cc-1e78-4c91-9b78-68a30e9e29d5", "user": "Anonymous", "ip": "127.0.0.1", "method": "GET", "path": "/", "status": 404, "duration_ms": 28.47, "payload": {}}
+[2026-02-03 21:19:29,097] WARNING Not Found: /
+[2026-02-03 21:19:29,099] WARNING "GET / HTTP/1.1" 404 2309
+[2026-02-03 21:19:29,230] WARNING {"timestamp": "2026-02-03 21:19:29", "request_id": "5318d6f6-7a1c-4201-bbd0-b6de2dbcfc85", "user": "Anonymous", "ip": "127.0.0.1", "method": "GET", "path": "/favicon.ico", "status": 404, "duration_ms": 3.09, "payload": {}}
+[2026-02-03 21:19:29,231] WARNING Not Found: /favicon.ico
+[2026-02-03 21:19:29,231] WARNING "GET /favicon.ico HTTP/1.1" 404 2360
+[2026-02-03 21:19:33,214] INFO "GET /admin/ HTTP/1.1" 302 0
+[2026-02-03 21:19:33,371] INFO "GET /admin/login/?next=/admin/ HTTP/1.1" 200 4173
+[2026-02-03 21:19:33,397] INFO "GET /static/admin/css/base.css HTTP/1.1" 304 0
+[2026-02-03 21:19:33,398] INFO "GET /static/admin/js/theme.js HTTP/1.1" 304 0
+[2026-02-03 21:19:33,398] INFO "GET /static/admin/css/dark_mode.css HTTP/1.1" 304 0
+[2026-02-03 21:19:33,400] INFO "GET /static/admin/css/nav_sidebar.css HTTP/1.1" 304 0
+[2026-02-03 21:19:33,400] INFO "GET /static/admin/css/login.css HTTP/1.1" 304 0
+[2026-02-03 21:19:33,401] INFO "GET /static/admin/css/responsive.css HTTP/1.1" 304 0
+[2026-02-03 21:19:33,403] INFO "GET /static/admin/js/nav_sidebar.js HTTP/1.1" 304 0
+[2026-02-03 21:19:42,649] INFO {"timestamp": "2026-02-03 21:19:42", "request_id": "564075a4-849f-49c3-b07e-bd6737588dd6", "user": "admin", "ip": "127.0.0.1", "method": "POST", "path": "/admin/login/", "status": 302, "duration_ms": 292.52, "payload": {}}
+[2026-02-03 21:19:42,659] INFO "POST /admin/login/?next=/admin/ HTTP/1.1" 302 0
+[2026-02-03 21:19:42,711] INFO "GET /admin/ HTTP/1.1" 200 8345
+[2026-02-03 21:19:42,738] INFO "GET /static/admin/css/dashboard.css HTTP/1.1" 304 0
+[2026-02-03 21:19:42,747] INFO "GET /static/admin/img/icon-addlink.svg HTTP/1.1" 304 0
+[2026-02-03 21:19:42,747] INFO "GET /static/admin/img/icon-changelink.svg HTTP/1.1" 304 0
+[2026-02-03 22:05:37,909] INFO C:\Users\ariel\Documents\MRP_NA_V.1\Backend\config\settings.py changed, reloading.
+[2026-02-03 22:05:38,680] INFO Watching for file changes with StatReloader
+[2026-02-03 22:07:54,082] INFO C:\Users\ariel\Documents\MRP_NA_V.1\Backend\core\apps.py changed, reloading.
+[2026-02-03 22:07:54,519] INFO Watching for file changes with StatReloader
+[2026-02-03 22:08:49,796] INFO C:\Users\ariel\Documents\MRP_NA_V.1\Backend\core\serializers.py changed, reloading.
+[2026-02-03 22:08:50,339] INFO Watching for file changes with StatReloader
+[2026-02-03 22:09:04,004] INFO C:\Users\ariel\Documents\MRP_NA_V.1\Backend\core\serializers.py changed, reloading.
+[2026-02-03 22:09:04,452] INFO Watching for file changes with StatReloader
+[2026-02-03 22:37:06,024] INFO C:\Users\ariel\Documents\MRP_NA_V.1\Backend\core\models.py changed, reloading.
+[2026-02-03 22:37:06,593] INFO Watching for file changes with StatReloader
+[2026-02-03 22:37:22,496] INFO C:\Users\ariel\Documents\MRP_NA_V.1\Backend\core\models.py changed, reloading.
+[2026-02-03 22:37:23,026] INFO Watching for file changes with StatReloader
+[2026-02-03 22:38:44,691] INFO C:\Users\ariel\Documents\MRP_NA_V.1\Backend\core\signals.py changed, reloading.
+[2026-02-03 22:38:45,199] INFO Watching for file changes with StatReloader
+[2026-02-03 22:38:53,665] INFO C:\Users\ariel\Documents\MRP_NA_V.1\Backend\core\signals.py changed, reloading.
+[2026-02-03 22:38:54,218] INFO Watching for file changes with StatReloader
+[2026-02-03 23:39:50,927] INFO Watching for file changes with StatReloader
+[2026-02-03 23:39:54,364] INFO "OPTIONS /api/core/auth/login/ HTTP/1.1" 200 0
+[2026-02-03 23:39:54,796] INFO {"timestamp": "2026-02-03 23:39:54", "request_id": "9e91be72-bb2a-4bc2-8782-1a3c1440a4d2", "user": "Anonymous", "ip": "127.0.0.1", "method": "POST", "path": "/api/core/auth/login/", "status": 200, "duration_ms": 405.42, "payload": {}}
+[2026-02-03 23:39:54,796] INFO "POST /api/core/auth/login/ HTTP/1.1" 200 628
+[2026-02-03 23:39:54,839] INFO "OPTIONS /api/core/users/me/ HTTP/1.1" 200 0
+[2026-02-03 23:39:54,851] INFO "GET /api/core/users/me/ HTTP/1.1" 200 177
+[2026-02-03 23:40:00,092] INFO "GET /api/core/users/me/ HTTP/1.1" 200 177
+[2026-02-03 23:40:00,102] INFO "GET /api/core/users/me/ HTTP/1.1" 200 177
+[2026-02-03 23:40:01,543] INFO "GET /api/core/users/me/ HTTP/1.1" 200 177
+[2026-02-03 23:40:01,548] INFO "GET /api/core/users/me/ HTTP/1.1" 200 177
+[2026-02-03 23:40:03,402] INFO "GET /api/core/users/me/ HTTP/1.1" 200 177
+[2026-02-03 23:40:03,406] INFO "GET /api/core/users/me/ HTTP/1.1" 200 177
+[2026-02-03 23:40:14,033] INFO "GET /api/core/users/me/ HTTP/1.1" 200 177
+[2026-02-03 23:40:14,038] INFO "GET /api/core/users/me/ HTTP/1.1" 200 177
+[2026-02-03 23:40:15,759] INFO "GET /api/core/users/me/ HTTP/1.1" 200 177
+[2026-02-03 23:40:15,766] INFO "GET /api/core/users/me/ HTTP/1.1" 200 177
+[2026-02-03 23:52:17,112] INFO {"timestamp": "2026-02-03 23:52:17", "request_id": "87157915-8f62-4e1d-afca-7dd66f6e9b66", "user": "Anonymous", "ip": "127.0.0.1", "method": "POST", "path": "/api/core/auth/login/", "status": 200, "duration_ms": 357.21, "payload": {}}
+[2026-02-03 23:52:17,113] INFO "POST /api/core/auth/login/ HTTP/1.1" 200 628
+[2026-02-03 23:52:17,142] INFO "GET /api/core/users/me/ HTTP/1.1" 200 177
+[2026-02-03 23:53:10,833] INFO "GET /api/core/users/me/ HTTP/1.1" 200 177
+[2026-02-03 23:53:10,838] INFO "GET /api/core/users/me/ HTTP/1.1" 200 177
+[2026-02-03 23:55:56,484] INFO "GET /api/core/users/me/ HTTP/1.1" 200 177
+[2026-02-03 23:55:56,490] INFO "GET /api/core/users/me/ HTTP/1.1" 200 177
+[2026-02-03 23:56:38,662] INFO "GET /api/core/users/me/ HTTP/1.1" 200 177
+[2026-02-03 23:56:38,667] INFO "GET /api/core/users/me/ HTTP/1.1" 200 177
+[2026-02-03 23:57:15,566] INFO "OPTIONS /api/core/users/1/ HTTP/1.1" 200 0
+[2026-02-03 23:57:15,625] INFO {"timestamp": "2026-02-03 23:57:15", "request_id": "2135f30e-146e-4cd0-af50-602426b1e442", "user": "admin", "ip": "127.0.0.1", "method": "PATCH", "path": "/api/core/users/1/", "status": 200, "duration_ms": 57.34, "payload": {}}
+[2026-02-03 23:57:15,627] INFO "PATCH /api/core/users/1/ HTTP/1.1" 200 278
+[2026-02-03 23:57:15,659] INFO "GET /api/core/users/me/ HTTP/1.1" 200 177
+[2026-02-03 23:57:33,118] WARNING {"timestamp": "2026-02-03 23:57:33", "request_id": "f6836336-5ad8-474e-8f00-18f3d48fbeb0", "user": "Anonymous", "ip": "127.0.0.1", "method": "POST", "path": "/api/core/auth/login/", "status": 401, "duration_ms": 279.33, "payload": {}}
+[2026-02-03 23:57:33,122] WARNING Unauthorized: /api/core/auth/login/
+[2026-02-03 23:57:33,123] WARNING "POST /api/core/auth/login/ HTTP/1.1" 401 63
+[2026-02-03 23:57:42,458] WARNING {"timestamp": "2026-02-03 23:57:42", "request_id": "254ee768-a42f-43e8-ab30-aef7633fcb8c", "user": "Anonymous", "ip": "127.0.0.1", "method": "POST", "path": "/api/core/auth/login/", "status": 401, "duration_ms": 271.98, "payload": {}}
+[2026-02-03 23:57:42,459] WARNING Unauthorized: /api/core/auth/login/
+[2026-02-03 23:57:42,459] WARNING "POST /api/core/auth/login/ HTTP/1.1" 401 63
+[2026-02-03 23:57:51,803] INFO {"timestamp": "2026-02-03 23:57:51", "request_id": "9b1c8a60-06a5-475b-88c1-c28b95bbb9a7", "user": "Anonymous", "ip": "127.0.0.1", "method": "POST", "path": "/api/core/auth/login/", "status": 200, "duration_ms": 308.43, "payload": {}}
+[2026-02-03 23:57:51,806] INFO "POST /api/core/auth/login/ HTTP/1.1" 200 628
+[2026-02-03 23:57:51,836] INFO "GET /api/core/users/me/ HTTP/1.1" 200 177
